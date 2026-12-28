@@ -88,7 +88,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "fs-module-format-embeds"
+name = "fs-formats-embeds"
 version = "0.1.0"
 dependencies = [
  "fs-core-command",
@@ -98,7 +98,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "fs-module-format-finding"
+name = "fs-formats-finding"
 version = "0.1.0"
 dependencies = [
  "fs-core-format",

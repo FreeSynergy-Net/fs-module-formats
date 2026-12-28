@@ -4,7 +4,7 @@ mod common;
 
 use common::{counted, media, pkg, spec};
 use fs_core_format::{LABEL_MAX, MAGIC_REACH_MAX, MagicRule};
-use fs_module_format_finding::{Evidence, HEAD_MAX, NAME_MAX, Source, find};
+use fs_formats_finding::{Evidence, HEAD_MAX, NAME_MAX, Source, find};
 
 #[test]
 fn the_head_cap_is_the_reach_a_rule_may_have() {

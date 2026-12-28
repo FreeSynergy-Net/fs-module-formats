@@ -7,7 +7,7 @@ edition = "2024"
 license = "MIT OR Apache-2.0"
 rust-version = "1.95"
 authors = ["FreeSynergy <support@freesynergy.net>"]
-repository = "https://github.com/FreeSynergy-Net/fs-module-format"
+repository = "https://github.com/FreeSynergy-Net/fs-module-formats"
 publish = ["freesynergy"]
 version = "0.1.0"
 
@@ -17,7 +17,7 @@ fs-core-value = { version = "0.4.0", registry = "freesynergy" }
 fs-core-format = { version = "0.1.0", registry = "freesynergy" }
 fs-format-commonmark-links = { version = "0.1.0", registry = "freesynergy" }
 fs-format-html = { version = "0.1.0", registry = "freesynergy" }
-fs-module-format-finding = { path = "crates/fs-module-format-finding", version = "0.1.0", registry = "freesynergy" }
+fs-formats-finding = { path = "crates/fs-formats-finding", version = "0.1.0", registry = "freesynergy" }
 
 [workspace.lints.rust]
 unsafe_code = "forbid"

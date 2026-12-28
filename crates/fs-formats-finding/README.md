@@ -1,4 +1,4 @@
-# fs-module-format-finding
+# fs-formats-finding
 
 Layer 0. Finds out what ONE thing could be from a bounded head (at most 64 KiB), an optional name and an optional declared
 media type, and hands the result on as a plain `Finding`. It decides nothing and opens nothing.

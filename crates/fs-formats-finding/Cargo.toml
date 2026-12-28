@@ -1,5 +1,5 @@
 [package]
-name = "fs-module-format-finding"
+name = "fs-formats-finding"
 description = "What is found out about one thing from a bounded head, a name and a claim: the evidence of each answer, the candidates and the plain Finding the open decision reads. Pure; the rules are the declarations of the formats, never a list of ours"
 version.workspace = true
 edition.workspace = true

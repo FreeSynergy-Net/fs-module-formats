@@ -4,7 +4,7 @@ mod common;
 
 use common::{counted, media, pkg, spec};
 use fs_core_format::MagicRule;
-use fs_module_format_finding::{Evidence, Presence, Source, Trust, find};
+use fs_formats_finding::{Evidence, Presence, Source, Trust, find};
 
 #[test]
 fn bytes_beat_name_beat_claim() {

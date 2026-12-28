@@ -1,4 +1,4 @@
-# fs-module-format-embeds
+# fs-formats-embeds
 
 The reader of embedded objects in a text, for a window that shows a text (a note, a page, a message) and must put the object a person pointed at into it: `![text](fs:object/Task/<id>)` in markdown and `<fs-object target="fs:object/Task/<id>">` in html. It reads with the same two formats as everything else (`fs-format-commonmark-links`, `fs-format-html`), so one notation gives one command, and it hands back, in reading order, one item per embed: the label and either a [`RenderRequest`] (a command in render mode) or the refusal that says why not.
 

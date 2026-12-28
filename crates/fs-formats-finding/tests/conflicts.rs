@@ -4,7 +4,7 @@ mod common;
 
 use common::{counted, media, pkg, spec};
 use fs_core_format::MagicRule;
-use fs_module_format_finding::{Presence, Source, Trust, find};
+use fs_formats_finding::{Presence, Source, Trust, find};
 
 #[test]
 fn an_installed_package_and_its_own_catalog_copy_are_no_conflict() {
@@ -101,8 +101,8 @@ fn catalog_copies_of_different_packages_alone_are_a_conflict_both_out() {
 
 #[test]
 fn a_package_identity_is_checked() {
-    assert!(fs_module_format_finding::PackageId::new("").is_none());
-    assert!(fs_module_format_finding::PackageId::new("a\nb").is_none());
+    assert!(fs_formats_finding::PackageId::new("").is_none());
+    assert!(fs_formats_finding::PackageId::new("a\nb").is_none());
     // The identities of a conflict are shown to a person: no character that hides or reorders text.
     for hidden in [
         "\u{202E}",
@@ -116,10 +116,10 @@ fn a_package_identity_is_checked() {
     ] {
         let text = format!("pack{hidden}age");
         assert!(
-            fs_module_format_finding::PackageId::new(&text).is_none(),
+            fs_formats_finding::PackageId::new(&text).is_none(),
             "{hidden:?}"
         );
     }
-    assert!(fs_module_format_finding::PackageId::new(&"x".repeat(129)).is_none());
-    assert!(fs_module_format_finding::PackageId::new(&"x".repeat(128)).is_some());
+    assert!(fs_formats_finding::PackageId::new(&"x".repeat(129)).is_none());
+    assert!(fs_formats_finding::PackageId::new(&"x".repeat(128)).is_some());
 }

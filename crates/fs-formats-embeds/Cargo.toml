@@ -1,5 +1,5 @@
 [package]
-name = "fs-module-format-embeds"
+name = "fs-formats-embeds"
 description = "The reader of embedded objects in a text: ![text](fs:...) and <fs-object> by the same formats as the starter, giving a render command for the target, never knowing what a task is"
 version.workspace = true
 edition.workspace = true

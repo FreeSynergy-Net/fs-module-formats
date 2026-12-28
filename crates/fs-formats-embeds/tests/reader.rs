@@ -4,7 +4,7 @@
 
 use fs_core_command::{Mode, RefusalCode, Target};
 use fs_core_value::{CheckedName, KindName};
-use fs_module_format_embeds::{KnownKinds, ReadError, Vocabulary, read_html, read_markdown};
+use fs_formats_embeds::{KnownKinds, ReadError, Vocabulary, read_html, read_markdown};
 
 const ID: &str = "01934f5e-7b3c-7a11-8c2d-123456789abc";
 

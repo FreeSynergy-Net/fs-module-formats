@@ -1,4 +1,4 @@
-# Open work – fs-module-format
+# Open work – fs-module-formats
 
 - [ ] The module sheet (`commands.toml`): the words of the module (find a format for a thing; read the embedded objects of a text) and the kinds it needs, if any; today the repo holds only the two crates.
 - [ ] Any other format logic the core must not hold comes here (A1 ruling): collect the cards of the fs-core-format family before its first tag.

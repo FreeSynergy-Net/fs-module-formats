@@ -2,7 +2,7 @@
 
 use fs_core_format::{Ending, FormatSpec, MagicRule};
 use fs_core_value::{CheckedName, KindKey, MediaType};
-use fs_module_format_finding::PackageId;
+use fs_formats_finding::PackageId;
 
 pub fn media(text: &str) -> MediaType {
     MediaType::parse(text).expect("a media type")
@@ -22,7 +22,7 @@ pub fn spec(media_type: &str, endings: &[&str], rules: Vec<MagicRule>) -> Format
 }
 
 /// The media type names of the candidates that count, in their order.
-pub fn counted(finding: &fs_module_format_finding::Finding) -> Vec<String> {
+pub fn counted(finding: &fs_formats_finding::Finding) -> Vec<String> {
     finding
         .counting()
         .map(|one| one.media_type.as_str().to_owned())

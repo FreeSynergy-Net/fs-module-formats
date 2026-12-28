@@ -3,14 +3,14 @@
 
 use fs_core_format::{FormatSpec, MagicRule};
 use fs_core_value::MediaType;
-use fs_module_format_finding::{PackageId, Source, find};
+use fs_formats_finding::{PackageId, Source, find};
 
 fn media(text: &str) -> MediaType {
     MediaType::parse(text).expect("a media type")
 }
 
 /// Whether a format of this type is one the finding counts.
-fn counted(finding: &fs_module_format_finding::Finding, spec: &FormatSpec) -> bool {
+fn counted(finding: &fs_formats_finding::Finding, spec: &FormatSpec) -> bool {
     finding
         .counting()
         .any(|candidate| candidate.media_type == spec.media_type)

@@ -4,7 +4,7 @@ mod common;
 
 use common::{counted, media, pkg, spec};
 use fs_core_format::MagicRule;
-use fs_module_format_finding::{Finding, Presence, Source, Trust, find};
+use fs_formats_finding::{Finding, Presence, Source, Trust, find};
 
 fn shuffled<T: Clone>(items: &[T], seed: u64) -> Vec<T> {
     let mut out = items.to_vec();
