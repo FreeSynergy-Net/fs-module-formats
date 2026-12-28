@@ -18,6 +18,7 @@ fs-core-format = { version = "0.1.0", registry = "freesynergy" }
 fs-format-commonmark-links = { version = "0.1.0", registry = "freesynergy" }
 fs-format-fsp = { version = "0.1.0", registry = "freesynergy" }
 fs-format-html = { version = "0.1.0", registry = "freesynergy" }
+fs-core-object-host = { version = "0.9.0", registry = "freesynergy" }
 fs-formats-finding = { path = "crates/fs-formats-finding", version = "0.1.0", registry = "freesynergy" }
 
 [workspace.lints.rust]

@@ -6,10 +6,30 @@ fs-core-value = { git = "https://github.com/FreeSynergy-Net/fs-core-registry", r
 fs-core-time = { git = "https://github.com/FreeSynergy-Net/fs-core-registry", rev = "d17fbc62628d60e324f668cc704035f4ab375ca7" }
 fs-core-command = { git = "https://github.com/FreeSynergy-Net/fs-core-registry", rev = "d17fbc62628d60e324f668cc704035f4ab375ca7" }
 fs-core-code = { git = "https://github.com/FreeSynergy-Net/fs-core-registry", rev = "d17fbc62628d60e324f668cc704035f4ab375ca7" }
-fs-core-format = { git = "https://github.com/FreeSynergy-Net/fs-core-format", rev = "74103ef53ca4f15b2ce5c81836598cde84639eaa" }
-fs-format-synonyms = { git = "https://github.com/FreeSynergy-Net/fs-format-synonyms", rev = "18c4ef1d9f38ad4137c69c9537b7f0294a3165f6" }
-fs-format-target = { git = "https://github.com/FreeSynergy-Net/fs-format-target", rev = "525685df4ca48509a1301a08003c2961ac065fd2" }
+fs-core-format         = { git = "https://github.com/FreeSynergy-Net/fs-core-format",         rev = "74103ef53ca4f15b2ce5c81836598cde84639eaa" }
+fs-format-synonyms     = { git = "https://github.com/FreeSynergy-Net/fs-format-synonyms",     rev = "18c4ef1d9f38ad4137c69c9537b7f0294a3165f6" }
+fs-format-target       = { git = "https://github.com/FreeSynergy-Net/fs-format-target",       rev = "525685df4ca48509a1301a08003c2961ac065fd2" }
 fs-format-command-line = { git = "https://github.com/FreeSynergy-Net/fs-format-command-line", rev = "bb4f68af0a7de8f7c1485561868f0d33cd22bc62" }
 fs-format-commonmark-links = { git = "https://github.com/FreeSynergy-Net/fs-format-commonmark", rev = "53377fd32e97dfe0f2cc0a54da3752dd07daa605" }
-fs-format-html = { git = "https://github.com/FreeSynergy-Net/fs-format-html", rev = "b31628ea923bb469df078029a7ca2285e03ac617" }
-fs-format-fsp = { git = "https://github.com/FreeSynergy-Net/fs-format-fsp", rev = "1e103abb5e7808ef2b49c3e45cafdc397cef7b75" }
+fs-format-html         = { git = "https://github.com/FreeSynergy-Net/fs-format-html",         rev = "b31628ea923bb469df078029a7ca2285e03ac617" }
+fs-format-fsp          = { git = "https://github.com/FreeSynergy-Net/fs-format-fsp",          rev = "9effb83ad02f155f831563ed2147f686a193f598" }
+
+# The object host of C2 (names head), with the crates it needs from the same repo.
+fs-core-object-host = { git = "https://github.com/FreeSynergy-Net/fs-core-object", rev = "8c65ae63fe3937454a2e719ebb032deb8a2c8c58" }
+fs-objects = { git = "https://github.com/FreeSynergy-Net/fs-core-object", rev = "8c65ae63fe3937454a2e719ebb032deb8a2c8c58" }
+fs-object = { git = "https://github.com/FreeSynergy-Net/fs-core-object", rev = "8c65ae63fe3937454a2e719ebb032deb8a2c8c58" }
+fs-object-path         = { git = "https://github.com/FreeSynergy-Net/fs-object-path",         rev = "7ffddf5c02b55424233dd0a2cd6012eadebce36c" }
+fs-core-contract = { git = "https://github.com/FreeSynergy-Net/fs-core-connector", rev = "b8d6a77d6e71a288a281ef82058ace4e75e19e8f" }
+fs-core-door-client = { git = "https://github.com/FreeSynergy-Net/fs-core-door", rev = "b3c22e2f1c8b8ef7b4f9953692e9bbb6195851c2" }
+fs-core-os = { git = "https://github.com/FreeSynergy-Net/fs-core-connector", rev = "b8d6a77d6e71a288a281ef82058ace4e75e19e8f" }
+fs-core-registry = { git = "https://github.com/FreeSynergy-Net/fs-core-registry", rev = "d17fbc62628d60e324f668cc704035f4ab375ca7" }
+fs-object-language-tag = { git = "https://github.com/FreeSynergy-Net/fs-object-language-tag", rev = "2cc85c6bb946c27a2e6cbf3b6485195e7a1d4946" }
+
+
+# more of the format table (the new fsp needs them)
+fs-format-mcp          = { git = "https://github.com/FreeSynergy-Net/fs-format-mcp",          rev = "fc582f85f410a2da16de0158743c664e06a399f3" }
+fs-format-toml         = { git = "https://github.com/FreeSynergy-Net/fs-format-toml",         rev = "96e52608aed4545a5e0c278c0b758d295df6c769" }
+fs-core-connector = { git = "https://github.com/FreeSynergy-Net/fs-core-connector", rev = "b8d6a77d6e71a288a281ef82058ace4e75e19e8f" }
+fs-core-install-plan = { git = "https://github.com/FreeSynergy-Net/fs-core-connector", rev = "b8d6a77d6e71a288a281ef82058ace4e75e19e8f" }
+fs-formats-finding     = { git = "https://github.com/FreeSynergy-Net/fs-module-formats",      rev = "daab137f26487b74ad8bd3abd59ad957e6304ac6" }
+fs-formats-embeds      = { git = "https://github.com/FreeSynergy-Net/fs-module-formats",      rev = "daab137f26487b74ad8bd3abd59ad957e6304ac6" }

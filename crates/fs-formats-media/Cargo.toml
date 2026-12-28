@@ -1,0 +1,22 @@
+[package]
+name = "fs-formats-media"
+description = "The media finder of the object host over the one sniffer of the formats: the declared formats of the installed packages decide, a head that is not proven stays unproven"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+publish.workspace = true
+readme = "README.md"
+
+[dependencies]
+fs-core-format.workspace = true
+fs-core-object-host.workspace = true
+fs-formats-finding.workspace = true
+
+[dev-dependencies]
+fs-core-value.workspace = true
+
+[lints]
+workspace = true
