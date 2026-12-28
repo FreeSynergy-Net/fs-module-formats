@@ -35,6 +35,15 @@ fn a_format_counts_only_when_the_bytes_prove_its_type() {
     assert!(!counted(&proven, &other));
 }
 
+/// A declaration that records what it was asked.
+struct Spy(std::cell::RefCell<Vec<String>>);
+impl Declared for Spy {
+    fn answers(&self, media_type: &MediaType) -> bool {
+        self.0.borrow_mut().push(media_type.to_string());
+        false
+    }
+}
+
 #[test]
 fn a_declaration_is_asked_only_with_the_types_that_count() {
     let mut pdf = FormatSpec::new(media("application/pdf"));
@@ -49,14 +58,6 @@ fn a_declaration_is_asked_only_with_the_types_that_count() {
         !handled_by(&by_name_only, &pdf),
         "a name alone asks nothing"
     );
-    /// A declaration that records what it was asked.
-    struct Spy(std::cell::RefCell<Vec<String>>);
-    impl Declared for Spy {
-        fn answers(&self, media_type: &MediaType) -> bool {
-            self.0.borrow_mut().push(media_type.to_string());
-            false
-        }
-    }
     let spy = Spy(std::cell::RefCell::new(Vec::new()));
     assert!(!handled_by(&by_name_only, &spy));
     assert!(
