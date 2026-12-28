@@ -12,3 +12,4 @@ fs-format-target = { git = "https://github.com/FreeSynergy-Net/fs-format-target"
 fs-format-command-line = { git = "https://github.com/FreeSynergy-Net/fs-format-command-line", rev = "bb4f68af0a7de8f7c1485561868f0d33cd22bc62" }
 fs-format-commonmark-links = { git = "https://github.com/FreeSynergy-Net/fs-format-commonmark", rev = "53377fd32e97dfe0f2cc0a54da3752dd07daa605" }
 fs-format-html = { git = "https://github.com/FreeSynergy-Net/fs-format-html", rev = "b31628ea923bb469df078029a7ca2285e03ac617" }
+fs-format-fsp = { git = "https://github.com/FreeSynergy-Net/fs-format-fsp", rev = "030360d28888e159d33269002e0b89236a0cef43" }

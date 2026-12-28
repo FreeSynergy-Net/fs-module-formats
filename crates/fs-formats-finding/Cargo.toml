@@ -13,6 +13,7 @@ readme = "README.md"
 [dependencies]
 fs-core-format.workspace = true
 fs-core-value.workspace = true
+fs-format-fsp.workspace = true
 
 [lints]
 workspace = true
