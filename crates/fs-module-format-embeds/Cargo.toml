@@ -1,0 +1,20 @@
+[package]
+name = "fs-module-format-embeds"
+description = "The reader of embedded objects in a text: ![text](fs:...) and <fs-object> by the same formats as the starter, giving a render command for the target, never knowing what a task is"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+publish.workspace = true
+readme = "README.md"
+
+[dependencies]
+fs-core-command.workspace = true
+fs-core-value.workspace = true
+fs-format-commonmark-links.workspace = true
+fs-format-html.workspace = true
+
+[lints]
+workspace = true
