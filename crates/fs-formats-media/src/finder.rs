@@ -3,8 +3,8 @@
 //! Pattern: Adapter (a port of the host over a pure function).
 
 use fs_core_format::FormatSpec;
-use fs_formats_finding::{Evidence, PackageId, Presence, Source, Trust, find};
 use fs_core_object_host::MediaFinder;
+use fs_formats_finding::{Evidence, PackageId, Presence, Source, Trust, find};
 
 /// One declaration the finder may use, owned.
 #[derive(Clone, Debug)]

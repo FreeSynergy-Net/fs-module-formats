@@ -1,10 +1,10 @@
 //! The media finder over the sniffer: one proven type is the answer; nothing proven, an ambiguous head and a catalog copy are no answer.
 
 use fs_core_format::{FormatSpec, MagicRule};
-use fs_formats_finding::{PackageId, Presence, Trust};
-use fs_formats_media::{Declared, FindingMedia};
 use fs_core_object_host::MediaFinder;
 use fs_core_value::{CheckedName, KindKey, MediaType};
+use fs_formats_finding::{PackageId, Presence, Trust};
+use fs_formats_media::{Declared, FindingMedia};
 
 fn spec(media: &str, rules: Vec<MagicRule>) -> FormatSpec {
     let mut spec = FormatSpec::new(MediaType::parse(media).unwrap());
