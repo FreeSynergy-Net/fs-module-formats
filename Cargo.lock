@@ -59,7 +59,7 @@ dependencies = [
 [[package]]
 name = "fs-format-fsp"
 version = "0.1.0"
-source = "git+https://github.com/FreeSynergy-Net/fs-format-fsp?rev=030360d28888e159d33269002e0b89236a0cef43#030360d28888e159d33269002e0b89236a0cef43"
+source = "git+https://github.com/FreeSynergy-Net/fs-format-fsp?rev=1e103abb5e7808ef2b49c3e45cafdc397cef7b75#1e103abb5e7808ef2b49c3e45cafdc397cef7b75"
 dependencies = [
  "fs-core-command",
  "fs-core-format",
