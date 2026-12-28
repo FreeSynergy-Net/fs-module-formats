@@ -31,5 +31,3 @@ fs-format-mcp          = { git = "https://github.com/FreeSynergy-Net/fs-format-m
 fs-format-toml         = { git = "https://github.com/FreeSynergy-Net/fs-format-toml",         rev = "96e52608aed4545a5e0c278c0b758d295df6c769" }
 fs-core-connector = { git = "https://github.com/FreeSynergy-Net/fs-core-connector", rev = "b8d6a77d6e71a288a281ef82058ace4e75e19e8f" }
 fs-core-install-plan = { git = "https://github.com/FreeSynergy-Net/fs-core-connector", rev = "b8d6a77d6e71a288a281ef82058ace4e75e19e8f" }
-fs-formats-finding     = { git = "https://github.com/FreeSynergy-Net/fs-module-formats",      rev = "daab137f26487b74ad8bd3abd59ad957e6304ac6" }
-fs-formats-embeds      = { git = "https://github.com/FreeSynergy-Net/fs-module-formats",      rev = "daab137f26487b74ad8bd3abd59ad957e6304ac6" }
